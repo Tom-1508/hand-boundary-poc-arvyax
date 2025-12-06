@@ -83,7 +83,7 @@ If your hand isn’t detected properly, adjust the **HSV trackbars** to match yo
 Move your hand toward the virtual box:
 SAFE → WARNING → **DANGER (flashing “DANGER DANGER”)**
 
-Record this process for your submission.
+video youtube link : [https://youtu.be/TT7bG3wuJPs]
 
 ---
 
